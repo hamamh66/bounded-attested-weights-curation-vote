@@ -1,0 +1,8 @@
+{
+  "name": "curation-vote-bounds",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Curation vote with contract-computed bounds on attested weights: contract, tests, reference model and simulator",
+  "scripts": { "test": "hardhat run --no-compile test/run_all.js" },
+  "devDependencies": { "hardhat": "2.22.17", "solc": "0.8.24", "ethers": "^6.13.0" }
+}

@@ -1,0 +1,273 @@
+{
+ "compiler": "0.8.24+commit.e11b9ed9.Emscripten.clang",
+ "evm": "Hardhat Network, Cancun",
+ "optimizerRuns": 200,
+ "negative": {
+  "total": 34,
+  "passed": 34,
+  "list": [
+   {
+    "name": "commit by an account that never joined reverts",
+    "ok": true
+   },
+   {
+    "name": "attestation with fewer than 2f+1 signatures reverts",
+    "ok": true
+   },
+   {
+    "name": "attestation with a duplicated signer reverts",
+    "ok": true
+   },
+   {
+    "name": "attestation signed by a non-replica reverts",
+    "ok": true
+   },
+   {
+    "name": "signatures on another risk flag are refused",
+    "ok": true
+   },
+   {
+    "name": "second attestation reverts",
+    "ok": true
+   },
+   {
+    "name": "double commit reverts",
+    "ok": true
+   },
+   {
+    "name": "reveal during the commit window reverts",
+    "ok": true
+   },
+   {
+    "name": "finalize before the end of the reveal window reverts",
+    "ok": true
+   },
+   {
+    "name": "commit after the commit window reverts",
+    "ok": true
+   },
+   {
+    "name": "attestation after the commit window reverts",
+    "ok": true
+   },
+   {
+    "name": "reveal with a wrong salt reverts",
+    "ok": true
+   },
+   {
+    "name": "reveal of the other vote reverts",
+    "ok": true
+   },
+   {
+    "name": "reveal of another curator's commitment reverts",
+    "ok": true
+   },
+   {
+    "name": "reveal with an inflated weight reverts",
+    "ok": true
+   },
+   {
+    "name": "reveal with another curator's proof reverts",
+    "ok": true
+   },
+   {
+    "name": "reveal by an account that did not commit reverts",
+    "ok": true
+   },
+   {
+    "name": "double reveal reverts",
+    "ok": true
+   },
+   {
+    "name": "settlement of an undecided ballot reverts",
+    "ok": true
+   },
+   {
+    "name": "reveal after the reveal window reverts",
+    "ok": true
+   },
+   {
+    "name": "second finalize reverts",
+    "ok": true
+   },
+   {
+    "name": "resolution of a proposal that is not escalated reverts",
+    "ok": true
+   },
+   {
+    "name": "a ballot is settled once (second call changes nothing)",
+    "ok": true
+   },
+   {
+    "name": "an unrevealed commitment is settled as disagreement and slashed",
+    "ok": true
+   },
+   {
+    "name": "settlement of an account that did not commit reverts",
+    "ok": true
+   },
+   {
+    "name": "mint by an address other than the curator contract reverts",
+    "ok": true
+   },
+   {
+    "name": "a proposal without counted ballots is escalated",
+    "ok": true
+   },
+   {
+    "name": "resolution by an address other than the administrator reverts",
+    "ok": true
+   },
+   {
+    "name": "an approval by the administrator mints",
+    "ok": true
+   },
+   {
+    "name": "the asset contract can be set only once",
+    "ok": true
+   },
+   {
+    "name": "rewards are pulled by the curator",
+    "ok": true
+   },
+   {
+    "name": "proof-gated design: reveal without proof reverts",
+    "ok": true
+   },
+   {
+    "name": "proof-gated design: reveal without attestation reverts",
+    "ok": true
+   },
+   {
+    "name": "proof-gated design: settlement by a third party reverts",
+    "ok": true
+   }
+  ]
+ },
+ "omission": {
+  "proofGated": {
+   "allEstablished": true,
+   "status": "Approved",
+   "honestBlocked": 4,
+   "wYes": 30000,
+   "wTot": 30000
+  },
+  "proposed": {
+   "allEstablished": true,
+   "status": "Escalated",
+   "honestBlocked": 0,
+   "wYes": 30000,
+   "wTot": 50000
+  }
+ },
+ "lockout": {
+  "curators": 5,
+  "proposals": 33,
+  "escalated": 33,
+  "firstBlocked": 33,
+  "pending": 32,
+  "commitAfterResolve": true
+ },
+ "gas": {
+  "perN": {
+   "10": {
+    "established": true,
+    "statusApproved": true,
+    "submit": 95751,
+    "attest": 77418,
+    "attestCalldata": 644,
+    "commit": 103109,
+    "revealProof": 77122,
+    "revealDefault": 68525,
+    "finalizeApproved": 85515,
+    "finalizeRejected": 31444,
+    "finalizeEscalated": 31192,
+    "resolveApprove": 82912,
+    "keeperSettle": 67512,
+    "proofLen": 4,
+    "totalAuto": 2060994
+   },
+   "30": {
+    "established": true,
+    "statusApproved": true,
+    "submit": 95751,
+    "attest": 77418,
+    "attestCalldata": 644,
+    "commit": 103111,
+    "revealProof": 76658,
+    "revealDefault": 68525,
+    "finalizeApproved": 85515,
+    "finalizeRejected": 31444,
+    "finalizeEscalated": 31326,
+    "resolveApprove": 82912,
+    "keeperSettle": 67512,
+    "proofLen": 5,
+    "totalAuto": 5651754
+   },
+   "50": {
+    "established": true,
+    "statusApproved": true,
+    "submit": 95751,
+    "attest": 77394,
+    "attestCalldata": 644,
+    "commit": 103112,
+    "revealProof": 77141,
+    "revealDefault": 68525,
+    "finalizeApproved": 85515,
+    "finalizeRejected": 31444,
+    "finalizeEscalated": 31326,
+    "resolveApprove": 82912,
+    "keeperSettle": 67512,
+    "proofLen": 6,
+    "totalAuto": 9271310
+   },
+   "100": {
+    "established": true,
+    "statusApproved": true,
+    "submit": 95751,
+    "attest": 77406,
+    "attestCalldata": 644,
+    "commit": 103112,
+    "revealProof": 77696,
+    "revealDefault": 68521,
+    "finalizeApproved": 85515,
+    "finalizeRejected": 31444,
+    "finalizeEscalated": 31326,
+    "resolveApprove": 82912,
+    "keeperSettle": 67512,
+    "proofLen": 7,
+    "totalAuto": 18339472
+   }
+  },
+  "attest": {
+   "1": {
+    "replicas": 4,
+    "signatures": 3,
+    "gas": 77394,
+    "calldata": 644
+   },
+   "2": {
+    "replicas": 7,
+    "signatures": 5,
+    "gas": 92494,
+    "calldata": 964
+   },
+   "3": {
+    "replicas": 10,
+    "signatures": 7,
+    "gas": 107571,
+    "calldata": 1284
+   }
+  },
+  "bytecodeBytes": 10290
+ },
+ "conformance": {
+  "traces": 15,
+  "proposals": 450,
+  "ballots": 3268,
+  "recordChecks": 450,
+  "comparedValues": 45118,
+  "blockedReveals": 204,
+  "mismatches": 0
+ }
+}

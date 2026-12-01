@@ -1,0 +1,8 @@
+{
+  "title": "Bounding untrusted off-chain agents in on-chain curation votes: contract, reference model and simulator",
+  "description": "Solidity contract for a curation vote with contract-computed bounds on attested weights, its test, conformance and gas campaign, a transaction-level reference model, a Monte-Carlo simulator with its result files, and the scripts for the exchange law and for the cost of building a record.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [{ "name": "Hamam, Habib", "affiliation": "Université de Moncton" }],
+  "keywords": ["blockchain", "smart contracts", "decentralised curation", "untrusted agents", "Sybil resistance", "commit-reveal"]
+}

@@ -1,0 +1,15 @@
+{
+ "traces": 24,
+ "settlements": 3840,
+ "fieldsPerSettlement": 10,
+ "mismatches": 0,
+ "mutantMismatches": 5247,
+ "gas": {
+  "newcomer_all": 37336,
+  "established_all": 37733,
+  "newcomer_estOnly": 32126,
+  "established_estOnly": 38165
+ },
+ "compiler": "0.8.24+commit.e11b9ed9.Emscripten.clang",
+ "evm": "Hardhat Network (cancun)"
+}
