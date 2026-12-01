@@ -38,7 +38,9 @@ The contract is compiled with solc 0.8.24 (optimiser, 200 runs, Cancun). Seeds a
 
 ## Citation
 
-Hamam, H. *Bounding untrusted off-chain agents in on-chain curation votes: contract, reference model and simulator.* GitHub and Zenodo, 2026. See `CITATION.cff`.
+Hamam, H. *Bounding untrusted off-chain agents in on-chain curation votes: contract, reference model and simulator* (v1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.24704348
+
+See also `CITATION.cff`.
 
 ## License
 
